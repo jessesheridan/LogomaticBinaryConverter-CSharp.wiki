@@ -1,6 +1,6 @@
 Welcome to the LogomaticBinaryConverter-CSharp wiki!
 
-I created this program in C# for converting the binary file that the Logomatic creates to a comma seperated value file.
+I created this program in C# for converting the binary file that [Logomatic](http://www.sparkfun.com/commerce/product_info.php?products_id=8627) creates to a comma seperated value file.
 
 Example output:
 
